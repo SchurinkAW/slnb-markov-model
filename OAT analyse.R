@@ -17,7 +17,6 @@ month_eval <- 84        # 7 jaar
 # alleen het effect van de parameter zijn en geen toevalsruis. NULL = willekeurig.
 seed_tornado <- 1
 
-# Base case tornado (a en d wijken af van Fig 1: daar a = 0.64, d = 0.64)
 base <- c(a = 0.58, b = 0.57, c = 0.05, d = 0.81)               # HR adjuvant bij occulte (SN+) metastasen
 
 ranges <- list(
