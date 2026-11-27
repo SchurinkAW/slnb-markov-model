@@ -19,8 +19,7 @@ Each scenario simulates 100,000 individuals.
 
 Parameters
 Parameter	Description	Base	Range
-d	HR adjuvant therapy, occult (SN+) nodal metastases	0.64	0.64–0.81
-a	HR adjuvant therapy, clinical nodal metastases	0.64	0.58–0.64
+d	HR adjuvant therapy, occult (SN+) nodal metastases	0.81	0.64–0.81
+a	HR adjuvant therapy, clinical nodal metastases	0.58	0.58–0.64
 b	HR neoadjuvant vs adjuvant therapy	0.57	0.52–0.63
 c	Proportion of nodal recurrences with synchronous distant metastases	0.05	0.02–0.10
-The one-way sensitivity analysis (tornado.R) uses a = 0.58 and d = 0.81 as its base case.
